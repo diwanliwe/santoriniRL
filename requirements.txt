@@ -1,0 +1,11 @@
+# Core dependencies
+numpy>=1.24.0
+
+# Testing
+pytest>=7.4.0
+
+# ML dependencies (for AlphaZero agent)
+torch>=2.0.0
+
+# Progress bars (optional but recommended)
+tqdm>=4.65.0
